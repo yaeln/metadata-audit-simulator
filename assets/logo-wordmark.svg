@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 64" role="img" aria-label="Metadata Audit Simulator">
+<style>.c{stroke:#1e293b}.t{fill:#1e293b}.a{stroke:#d97706}@media (prefers-color-scheme:dark){.c{stroke:#e2e8f0}.t{fill:#e2e8f0}.a{stroke:#f59e0b}}</style>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path class="c" stroke-width="3" d="M64 22 V10 Q64 6 60 6 H8 Q4 6 4 10 V54 Q4 58 8 58 H60 Q64 58 64 54 V38"/>
+  <path class="c" stroke-width="3" d="M12 16 H52 M12 42 H56 M12 50 H40"/>
+  <rect class="a" stroke-width="2" stroke-dasharray="3 3" x="12" y="24" width="26" height="8" rx="1.5"/>
+  <path class="a" stroke-width="2.5" d="M40 25 C 52 25, 58 23, 64 23 S 82 16, 92 20"/>
+  <path class="a" stroke-width="2.5" d="M40 28 C 52 28, 58 29, 64 29 S 82 34, 92 30"/>
+  <path class="a" stroke-width="2.5" d="M40 31 C 52 31, 58 35, 64 35 S 80 46, 92 42"/>
+</g>
+<text class="t" x="108" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600">Metadata Audit Simulator</text>
+</svg>

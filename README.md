@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="" width="120">
+
 # Metadata Audit Simulator
 
 **Created by Yael Netzer — built with Google Gemini & Claude (Anthropic).**
@@ -50,6 +52,19 @@ Open the app, tick **Demo mode (no API)**, load a CSV, and generate. Demo mode
 draws a local placeholder showing the exact prompt the AI *would* receive — the
 whole workflow, no key, no network calls.
 
+## Try a sample session
+
+Under **Load Dataset**, three buttons load a small sample session of real runs
+from the DH2027 study, with no key and no cost: three records each from the
+British Museum, the Dan Hadani press-photo archive (National Library of Israel)
+and Israeli art museums (museums.gov.il). Each record shows its generated runs,
+including refusals and text-only replies, next to the original image, which is
+loaded live from the holding institution (a direct image URL or a IIIF
+manifest). The art-museum records have no image link in their catalogue export,
+so the sample adds an `original_image_url` column taken from each item's page on
+museums.gov.il. The memorial-sticker records from the study are deliberately not
+included. The files are in [`samples/`](samples/).
+
 ## Generate real images
 
 Real image generation needs paid Google *Gemini API* access (image generation
@@ -101,12 +116,13 @@ The menu groups models by status (checked 9 Nov 2026 against the
 [Google AI Studio deprecations page](https://aistudio.google.com/docs/deprecations)
 and the [OpenAI deprecations page](https://developers.openai.com/api/docs/deprecations)):
 
-- **Google, current:** `gemini-nano-banana-2.1`, `gemini-3.1-flash-lite-image`,
+- **Google, current:** `gemini-nano-banana-2.1`, `gemini-3.1-flash-lite-image`
+  (the default: the cheapest current model),
   `gemini-3.1-flash-image`, `gemini-3-pro-image`.
 - **OpenAI, current:** `gpt-image-2.6-sunburst`, `gpt-image-2.6-flare`,
   `gpt-image-2.5-sunburst`, `gpt-image-2.5-flare`.
 - **Deprecated, still working:** `gemini-2.5-flash-image` (until at least
-  15 Mar 2027; the default, shared with the July 2026 runs), `gpt-image-1.5`
+  15 Mar 2027; used for the July 2026 runs, so pick it to repeat them), `gpt-image-1.5`
   and `gpt-image-1-mini` (until 1 Dec 2026).
 - **Shut down, kept for the record:** `imagen-4.0-generate-001` (17 Aug 2026),
   `gpt-image-1` (23 Oct 2026), `dall-e-3` (12 May 2026). Calls to these fail.
